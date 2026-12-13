@@ -1,13 +1,8 @@
-# Convite da Maya — 9 anos 🌸🚲
+# Convites digitais
 
-Convite virtual interativo (HTML, CSS e JavaScript puros), publicado no GitHub Pages.
+Repositório familiar com os convites digitais organizados por aniversário.
 
-## Onde editar
+- `maya/` — convite de 9 anos da Maya
+- `hugo/` — convite de 3 anos do Hugo
 
-| O quê | Onde |
-|---|---|
-| Data, horário, endereço | `index.html` (procure por ✏️) |
-| Data do contador | `EVENT_DATE` em `script.js` |
-| Link da planilha de confirmações | `SHEETS_URL` em `script.js` (veja `apps-script.gs`) |
-| Música | coloque `musica.mp3` na raiz |
-| Imagens | `img/` |
+A raiz contém uma página de entrada para escolher o convite. O projeto é compatível com GitHub Pages.

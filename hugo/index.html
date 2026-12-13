@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#B5D9EB">
+  <meta name="description" content="Convite digital de 3 anos do Hugo — uma grande aventura em construção!">
+  <title>Hugo 3 anos | Pequeno Construtor</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Patrick+Hand&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="assets/ui/029-envelope.png">
+  <link rel="preload" as="image" href="assets/fundos/fundo-mobile.png" media="(max-width: 759px)">
+  <link rel="preload" as="image" href="assets/fundos/fundo-desktop.png" media="(min-width: 760px)">
+  <link rel="preload" as="image" href="assets/identidade/006-logo-hugo.png">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/artwork.css?v=15">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o convite</a>
+  <canvas id="confetti" aria-hidden="true"></canvas>
+
+  <div class="splash" id="splash" role="dialog" aria-modal="true" aria-labelledby="splash-title">
+    <img class="splash__helmet" src="assets/decoracoes/007-capacete.png" alt="" aria-hidden="true">
+    <img class="splash__cone" src="assets/decoracoes/008-cone.png" alt="" aria-hidden="true">
+    <div class="splash__content">
+      <p class="eyebrow">Atenção, equipe!</p>
+      <img class="splash__envelope" src="assets/ui/029-envelope.png" width="414" height="291" alt="Envelope azul com selo de cone de construção">
+      <h1 id="splash-title">Você recebeu uma missão especial!</h1>
+      <p>Nosso pequeno construtor está fazendo <strong>3 anos</strong>.</p>
+      <button class="art-button art-button--yellow" id="open-invite" type="button"><span>Abrir convite</span></button>
+    </div>
+  </div>
+
+  <button class="music-button" id="music-button" type="button" aria-label="Tocar música" aria-pressed="false" hidden>
+    <img src="assets/ui/031-icone-musica.png" width="152" height="156" alt="">
+  </button>
+  <audio id="music" loop preload="none"></audio>
+
+  <header class="hero" id="inicio">
+    <img class="hero__bunting" src="assets/decoracoes/013-bandeirinhas.png" alt="" aria-hidden="true">
+    <img class="hero__balloons" src="assets/decoracoes/011-baloes.png" alt="" aria-hidden="true">
+    <div class="hero__inner reveal">
+      <p class="mission-tag">MISSÃO Nº 03</p>
+      <img class="brand-logo" src="assets/identidade/006-logo-hugo.png" width="1448" height="1086" alt="Hugo, 3 anos">
+      <p class="hero__lead">Uma grande aventura está<br><strong>em construção!</strong></p>
+      <a class="art-button art-button--blue" href="#detalhes"><span>Ver a missão</span></a>
+    </div>
+    <div class="construction-scene" aria-hidden="true">
+      <img class="scene-machine scene-machine--loader" src="assets/maquinas/001-pa-carregadeira.png" alt="">
+      <img class="scene-machine scene-machine--digger" src="assets/maquinas/002-escavadeira.png" alt="">
+      <img class="scene-gifts" src="assets/decoracoes/010-presentes.png" alt="">
+    </div>
+  </header>
+
+  <nav class="sign-nav" aria-label="Navegação do convite">
+    <img src="assets/decoracoes/023-placa-direcional.png" alt="" aria-hidden="true">
+    <a href="#detalhes">Detalhes</a><a href="#contagem">Contagem</a><a href="#confirmar">Confirmar</a>
+  </nav>
+
+  <main id="conteudo">
+    <section class="section scene-section reveal" aria-labelledby="scene-title">
+      <div class="title-sign"><img src="assets/ui/028-placa-titulo.png" width="729" height="166" alt=""><h2 id="scene-title">Prepare seu capacete!</h2></div>
+      <div class="video-frame">
+        <div class="video-frame__content" id="presentation">
+          <img class="presentation__background" src="assets/fundos/fundo-desktop.png" alt="">
+          <img class="toy-truck" src="assets/maquinas/003-caminhao-cacamba.png" tabindex="0" role="button" aria-label="Caminhão de brinquedo. Toque para buzinar">
+          <p>Venha construir memórias<br>com a gente!</p>
+        </div>
+        <img src="assets/ui/025-moldura-video.png" width="664" height="397" alt="Moldura ilustrada de construção">
+      </div>
+      <button class="beacon" id="beacon" type="button" aria-label="Ligar giroflex" aria-pressed="false"><img src="assets/ui/032-giroflex.png" width="273" height="293" alt="Giroflex amarelo"></button>
+    </section>
+
+    <section class="section reveal" id="detalhes" aria-labelledby="details-title">
+      <div class="title-sign"><img src="assets/ui/028-placa-titulo.png" width="729" height="166" alt=""><h2 id="details-title">Detalhes da obra</h2></div>
+      <div class="info-panel">
+        <img class="info-panel__bg" src="assets/ui/026-painel-informacoes.png" width="808" height="402" alt="">
+        <div class="info-panel__content">
+          <div class="detail"><img src="assets/ui/031-icone-calendario.png" width="148" height="151" alt=""><span><small>Data</small><strong data-config="dateLabel">A definir</strong></span></div>
+          <div class="detail"><img src="assets/ui/031-icone-relogio.png" width="149" height="150" alt=""><span><small>Horário</small><strong data-config="timeLabel">A definir</strong></span></div>
+          <div class="detail detail--wide"><img src="assets/ui/031-icone-localizacao.png" width="149" height="147" alt=""><span><small>Local</small><strong data-config="address">Endereço a definir</strong></span></div>
+        </div>
+      </div>
+      <p class="placeholder-note">Prepare o capacete — esperamos você para essa grande aventura!</p>
+    </section>
+
+    <section class="section reveal" id="contagem" aria-labelledby="count-title">
+      <div class="title-sign"><img src="assets/ui/028-placa-titulo.png" width="729" height="166" alt=""><h2 id="count-title">Falta pouco!</h2></div>
+      <div class="countdown-wrap">
+        <img src="assets/ui/027-moldura-contador.png" width="710" height="261" alt="Painel de contagem regressiva">
+        <div class="countdown" id="countdown" aria-live="polite">
+          <div><strong id="days">--</strong><small>Dias</small></div><div><strong id="hours">--</strong><small>Horas</small></div><div><strong id="minutes">--</strong><small>Min</small></div><div><strong id="seconds">--</strong><small>Seg</small></div>
+        </div>
+      </div>
+      <p class="countdown-message" id="countdown-message">A contagem começa quando a data for configurada.</p>
+    </section>
+
+    <section class="section reveal" id="confirmar" aria-labelledby="rsvp-title">
+      <div class="title-sign"><img src="assets/ui/028-placa-titulo.png" width="729" height="166" alt=""><h2 id="rsvp-title">Confirme a presença</h2></div>
+      <div class="rsvp-card">
+        <div class="dev-badge" id="dev-badge">MODO DE DESENVOLVIMENTO · não envia dados</div>
+        <img class="rsvp-card__icon" src="assets/ui/031-icone-confirmacao.png" width="154" height="156" alt="">
+        <p>Ajude-nos a preparar tudo com carinho.</p>
+        <form id="rsvp-form" novalidate>
+          <label>Nome do convidado<input id="guest-name" name="name" type="text" autocomplete="name" maxlength="80" required placeholder="Digite seu nome"></label>
+          <label>Acompanhantes<span class="stepper"><button type="button" data-step="-1" aria-label="Diminuir acompanhantes">−</button><input id="guest-count" name="guests" type="number" min="0" max="10" value="0" inputmode="numeric"><button type="button" data-step="1" aria-label="Aumentar acompanhantes">+</button></span></label>
+          <label>Recadinho para o Hugo <small>(opcional)</small><textarea id="message" name="message" maxlength="300" rows="3" placeholder="Escreva uma mensagem carinhosa..."></textarea></label>
+          <div class="rsvp-actions"><button class="art-button art-button--yellow" type="submit" data-answer="yes"><span>Vou com certeza!</span></button><button class="art-button art-button--gray" type="submit" data-answer="no"><span>Não poderei ir</span></button></div>
+          <p class="form-status" id="form-status" role="status"></p>
+        </form>
+      </div>
+    </section>
+
+    <section class="finale reveal">
+      <img class="finale__bunting" src="assets/decoracoes/013-bandeirinhas.png" alt="" aria-hidden="true">
+      <img class="finale__machine finale__machine--mixer" src="assets/maquinas/004-betoneira.png" alt="Caminhão betoneira de brinquedo">
+      <img class="finale__machine finale__machine--crane" src="assets/maquinas/005-guindaste.png" alt="Caminhão guindaste de brinquedo">
+      <p>Estamos construindo uma festa cheia de alegria<br>e esperando por você!</p>
+      <button class="gift" id="gift" type="button" aria-label="Abrir presente"><img src="assets/decoracoes/010-presentes.png" alt="Presentes de aniversário"></button>
+      <small>Feito com carinho para o Hugo.</small>
+    </section>
+  </main>
+  <script src="js/config.js?v=2"></script>
+  <script src="js/countdown.js"></script>
+  <script src="js/rsvp.js"></script>
+  <script src="js/main.js?v=2"></script>
+</body>
+</html>

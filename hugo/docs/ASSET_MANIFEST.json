@@ -1,0 +1,33 @@
+{
+  "sources": ["hugo-ui-assets.zip", "hugo-ilustracoes-e-fundos.zip"],
+  "reviewed": true,
+  "notes": [
+    "A biblioteca contém 42 PNGs organizados por finalidade.",
+    "Fundos são RGB; máquinas, identidade, decorações e componentes de UI possuem canal alfa.",
+    "A variante da betoneira foi preservada e não é uma duplicata exata."
+  ],
+  "groups": {
+    "machines": [
+      "assets/maquinas/001-pa-carregadeira.png",
+      "assets/maquinas/002-escavadeira.png",
+      "assets/maquinas/003-caminhao-cacamba.png",
+      "assets/maquinas/004-betoneira.png",
+      "assets/maquinas/004-betoneira-variante.png",
+      "assets/maquinas/005-guindaste.png"
+    ],
+    "branding": ["assets/identidade/006-logo-hugo.png"],
+    "decorations": [
+      "assets/decoracoes/007-capacete.png", "assets/decoracoes/008-cone.png",
+      "assets/decoracoes/009-barreira.png", "assets/decoracoes/010-presentes.png",
+      "assets/decoracoes/011-baloes.png", "assets/decoracoes/012-bolo.png",
+      "assets/decoracoes/013-bandeirinhas.png", "assets/decoracoes/014-areia-pedras-pa.png",
+      "assets/decoracoes/015-barreira-placa.png", "assets/decoracoes/016-carrinho-mao.png",
+      "assets/decoracoes/017-plantas.png", "assets/decoracoes/018-caixa-ferramentas.png",
+      "assets/decoracoes/019-chapeu-festa.png", "assets/decoracoes/020-faixa.png",
+      "assets/decoracoes/021-numero-3.png", "assets/decoracoes/022-cacamba-presentes.png",
+      "assets/decoracoes/023-placa-direcional.png", "assets/decoracoes/024-cupcake.png"
+    ],
+    "backgrounds": ["assets/fundos/fundo-mobile.png", "assets/fundos/fundo-desktop.png"],
+    "ui": "assets/ui/"
+  }
+}
