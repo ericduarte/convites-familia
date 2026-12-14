@@ -88,4 +88,4 @@
 }
 
 /* Tipografia temática do encerramento: robusta na mensagem e artesanal na assinatura. */
-.finale p{font-family:"Lilita One",var(--font-display);font-weight:400;letter-spacing:.015em;line-height:1.08;text-shadow:0 2px 0 rgba(250,248,242,.9)}.finale small{width:max-content;margin:2px auto 0;transform:translateY(-8px);font-family:"Patrick Hand",var(--font-body);font-size:clamp(1.2rem,3vw,1.55rem);letter-spacing:.02em}
+.finale p{font-family:"Lilita One",var(--font-display);font-weight:400;letter-spacing:.015em;line-height:1.08;text-shadow:0 2px 0 rgba(250,248,242,.9)}.finale small{width:max-content;margin:2px auto 0;transform:translateY(-25px);font-family:"Patrick Hand",var(--font-body);font-size:clamp(1.2rem,3vw,1.55rem);letter-spacing:.02em}
