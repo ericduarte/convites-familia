@@ -7,7 +7,16 @@
   if(config.musicPath&&config.features.music){music.src=config.musicPath;musicButton.hidden=false;}
   function syncMusic(){const playing=!music.paused;musicButton.setAttribute("aria-pressed",String(playing));musicButton.setAttribute("aria-label",playing?"Pausar música":"Tocar música");}
   musicButton.addEventListener("click",()=>{music.paused?music.play().catch(()=>{}):music.pause();syncMusic();});
-  const splash=document.getElementById("splash");document.getElementById("open-invite").addEventListener("click",event=>{document.body.classList.remove("invite-locked");splash.classList.add("is-closing");if(music.src)music.play().then(syncMusic).catch(()=>{});partyConfetti(event.clientX,event.clientY);setTimeout(()=>splash.remove(),750);});
+  const splash = document.getElementById("splash");
+  const logo = document.getElementById("logo-hugo");
+  document.getElementById("open-invite").addEventListener("click", event => {
+    document.body.classList.remove("invite-locked");
+    splash.classList.add("is-closing");
+    logo.scrollIntoView({ block: "start" });
+    if (music.src) music.play().then(syncMusic).catch(() => {});
+    partyConfetti(event.clientX, event.clientY);
+    setTimeout(() => splash.remove(), 750);
+  }, { once: true });
   const observer=new IntersectionObserver(entries=>entries.forEach(entry=>entry.isIntersecting&&entry.target.classList.add("is-visible")),{threshold:.12});document.querySelectorAll(".reveal").forEach(el=>observer.observe(el));
   const beacon=document.getElementById("beacon");beacon.addEventListener("click",()=>{const active=beacon.getAttribute("aria-pressed")!=="true";beacon.setAttribute("aria-pressed",String(active));beacon.setAttribute("aria-label",active?"Desligar giroflex":"Ligar giroflex");});
   const truck=document.querySelector(".toy-truck");function honk(){truck.classList.remove("is-honking");void truck.offsetWidth;truck.classList.add("is-honking");try{const ctx=new(window.AudioContext||window.webkitAudioContext)(),osc=ctx.createOscillator(),gain=ctx.createGain();osc.frequency.setValueAtTime(280,ctx.currentTime);osc.frequency.linearRampToValueAtTime(210,ctx.currentTime+.18);gain.gain.setValueAtTime(.055,ctx.currentTime);gain.gain.exponentialRampToValueAtTime(.001,ctx.currentTime+.23);osc.connect(gain).connect(ctx.destination);osc.start();osc.stop(ctx.currentTime+.24);}catch{}}
