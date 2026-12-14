@@ -46,7 +46,46 @@
 
 @keyframes truck-drive-forward{0%{left:-55%}42%,66%{left:24%}100%{left:110%}}
 
-.countdown strong{width:100%;text-align:center;transform:translateY(20%);font-variant-numeric:tabular-nums}
+.countdown-wrap {
+  container-type: inline-size;
+}
+
+.countdown {
+  inset: 0;
+  display: block;
+}
+
+.countdown div {
+  position: absolute;
+  inset: 0 auto 0 var(--visor-center);
+  width: 13.5%;
+  translate: -50% 0;
+}
+
+.countdown div:nth-child(1) { --visor-center: 19%; }
+.countdown div:nth-child(2) { --visor-center: 39.7%; }
+.countdown div:nth-child(3) { --visor-center: 60.8%; }
+.countdown div:nth-child(4) { --visor-center: 81.9%; }
+
+.countdown strong,
+.countdown small {
+  position: absolute;
+  width: 100%;
+  text-align: center;
+  line-height: 1;
+  translate: 0 -50%;
+}
+
+.countdown strong {
+  top: 56%;
+  font-size: 7.6cqw;
+  font-variant-numeric: tabular-nums;
+}
+
+.countdown small {
+  top: 73%;
+  font-size: clamp(.5rem, 1.9cqw, .85rem);
+}
 
 /* Tipografia temática do encerramento: robusta na mensagem e artesanal na assinatura. */
 .finale p{font-family:"Lilita One",var(--font-display);font-weight:400;letter-spacing:.015em;line-height:1.08;text-shadow:0 2px 0 rgba(250,248,242,.9)}.finale small{width:max-content;margin:2px auto 0;transform:translateY(-8px);font-family:"Patrick Hand",var(--font-body);font-size:clamp(1.2rem,3vw,1.55rem);letter-spacing:.02em}
