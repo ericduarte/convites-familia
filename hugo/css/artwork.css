@@ -18,11 +18,31 @@
 .title-sign h2{transform:translateY(-10%)}
 .beacon{margin:12px auto 0}
 
-/* Centralização óptica do conjunto entre os parafusos do painel. */
-.info-panel__content{transform:translateY(14%)}
-.info-panel__content .detail--wide{transform:translateY(clamp(-58px,-8vw,-28px))}
-.info-panel__content{grid-template-columns:minmax(0,1.65fr) minmax(0,.75fr) minmax(0,.9fr);grid-template-rows:1fr;align-items:center;justify-items:center;transform:none}.info-panel__content .detail--wide{grid-column:auto;transform:none}
-@media(max-width:520px){.info-panel__content{inset:14% 5% 11%;gap:3px}.info-panel__content .detail{gap:3px}.info-panel__content .detail img{width:34px}.info-panel__content .detail strong{font-size:.64rem}.info-panel__content .detail small{font-size:.52rem}}
+/* Duas linhas centradas na área útil da placa. */
+.info-panel .info-panel__content {
+  inset: 20% 10% 13%;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+  align-content: center;
+  justify-items: center;
+  gap: clamp(5px, 2vw, 18px);
+}
+
+.info-panel__content .detail--wide {
+  grid-column: 1 / -1;
+}
+
+.info-panel__content .detail img {
+  flex: none;
+  width: clamp(36px, 7vw, 62px);
+}
+
+.info-panel__content .detail strong {
+  font-size: clamp(.84rem, 2.6vw, 1.2rem);
+}
+
+.info-panel__content .detail small {
+  font-size: clamp(.65rem, 1.7vw, .84rem);
+}
 
 @keyframes truck-drive-forward{0%{left:-55%}42%,66%{left:24%}100%{left:110%}}
 
